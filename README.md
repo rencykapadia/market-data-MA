@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Market%20Data%20Pipeline&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Automated%20Cannabis%20Market Data%20Pipeline&descSize=18&descAlignY=60&descColor=8fd3c4" width="100%" />
+# 🚀 Market Data Pipeline
 
+### Automated Cannabis Market Data Pipeline
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-1a1a2e?style=for-the-badge&logo=python&logoColor=4ade80&labelColor=0d1117)
