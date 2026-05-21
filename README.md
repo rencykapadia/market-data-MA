@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Market Data Pipeline
+#  Market Data Pipeline
 
 ### Automated Cannabis Market Data Pipeline
 <br/>
@@ -457,7 +457,5 @@ docker run market-data
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 
-### ✅ Production Ready Pipeline
-<sub>Built with Python · Playwright · SQL Server · Azure Blob · Key Vault · Docker</sub>
 
 </div>
