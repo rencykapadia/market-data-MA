@@ -1,1 +1,6 @@
+# Virtual Environment
+venv/
+.venv/
 
+# Secrets / Credentials
+app/config/settings.py
