@@ -4,3 +4,6 @@ venv/
 
 # Secrets / Credentials
 app/config/settings.py
+
+app/scripts/tuscon
+app/scripts/conneticut
